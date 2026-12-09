@@ -1,0 +1,18 @@
+LISTADO DE: pruebas/ejemplo5.asm
+
+00000000                              1  ; ejemplo5.asm - Quinta Etapa: ejemplo de la sección 2.6 con ORG 0
+00000000                              2  BITS 32
+00000000                              3  .code
+00000000                              4  ORG 0
+00000000  B8 05 00 00 00              5  INICIO: MOV EAX, 5            ; inmediato de 32 bits
+00000005  89 05 20 00 00 00           6  MOV [VAR], EAX                ; VAR aún no definida: referencia absoluta
+0000000B  74 05                       7  JE OTRO                       ; OTRO aún no definida: salto corto (rel8)
+0000000D  E9 05 00 00 00              8  JMP FIN                       ; FIN aún no definida: salto largo (rel32)
+00000012  B8 01 00 00 00              9  OTRO: MOV EAX, 1
+00000017  90                         10  FIN: NOP
+00000018                             11  .data
+00000000                             12  ORG 0x20
+00000020  00 00 00 00                13  VAR: DD 0
+00000024                             14  END
+
+Errores: 0

@@ -1,0 +1,9 @@
+LISTADO DE: pruebas/ejemplo4.asm
+
+00000000                              1  BITS 32
+00000000  B8 0A 00 00 00              2  MOV EAX, 10
+00000005  BB 14 00 00 00              3  MOV EBX, 20
+0000000A  01 D8                       4  ADD EAX, EBX
+0000000C  29 D8                       5  SUB EAX, EBX
+
+Errores: 0

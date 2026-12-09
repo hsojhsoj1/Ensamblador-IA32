@@ -1,0 +1,4 @@
+pruebas/validos5.asm:7: advertencia: la etiqueta INICIO se declaró pero nunca se usó
+pruebas/validos5.asm:25: advertencia: la etiqueta TABLA se declaró pero nunca se usó
+pruebas/validos5.asm:26: advertencia: la etiqueta MSG se declaró pero nunca se usó
+pruebas/validos5.asm:27: advertencia: la etiqueta VAR se declaró pero nunca se usó

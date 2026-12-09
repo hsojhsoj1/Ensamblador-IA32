@@ -1,0 +1,1 @@
+pruebas/errores5_org.asm:5: error: valor fuera de rango (la dirección 00401000 queda fuera de la imagen de 64 KB)

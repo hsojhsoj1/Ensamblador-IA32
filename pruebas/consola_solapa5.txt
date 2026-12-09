@@ -1,0 +1,1 @@
+pruebas/solapa5.asm:6: error: la dirección ya contiene bytes de otra instrucción o dato (dirección 00000000)

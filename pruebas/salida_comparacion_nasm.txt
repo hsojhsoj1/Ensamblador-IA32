@@ -1,0 +1,4 @@
+COINCIDE: 36 bytes idénticos (salida_ejemplo5.hex vs nasm/ejemplo5_nasm.bin)
+COINCIDE: 77 bytes idénticos (salida_validos5.hex vs nasm/validos5_nasm.bin)
+COINCIDE: 22 bytes idénticos (salida_seccion8.hex vs nasm/seccion8_nasm.bin)
+COINCIDE: 40 bytes idénticos (salida_saltos5.hex vs nasm/saltos5_nasm.bin)

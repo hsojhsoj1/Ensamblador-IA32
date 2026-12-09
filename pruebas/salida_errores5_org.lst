@@ -1,0 +1,12 @@
+LISTADO DE: pruebas/errores5_org.asm
+
+00000000                              1  ; errores5_org.asm - Quinta Etapa: ORG fuera de la imagen y solapamiento
+00000000                              2  BITS 32
+00000000                              3  .code
+00000000                              4  ORG 00401000h                 ; FUERA_DE_RANGO: la imagen cubre 64 KB desde 0
+00401000                              5  MOV EAX, 1
+00401000                              6  .data
+00000000  01 00 02 00                 7  DW 1, 2                       ; el contador de datos empieza en 0: solapa el código
+00000004                              8  END
+
+Errores: 1

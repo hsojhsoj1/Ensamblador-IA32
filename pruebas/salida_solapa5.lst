@@ -1,0 +1,11 @@
+LISTADO DE: pruebas/solapa5.asm
+
+00000000                              1  ; solapa5.asm - Quinta Etapa: los datos sin ORG empiezan en 0 y solapan el código
+00000000                              2  BITS 32
+00000000                              3  .code
+00000000  B8 01 00 00 00              4  MOV EAX, 1
+00000005                              5  .data
+00000000                              6  DW 1, 2
+00000000                              7  END
+
+Errores: 1

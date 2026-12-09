@@ -1,0 +1,15 @@
+pruebas/errores5.asm:5: error: símbolo definido más de una vez (INICIO (ya definida en la línea 4))
+pruebas/errores5.asm:7: error: combinación de operandos no válida para la instrucción (los registros deben tener el mismo tamaño: AL y EAX)
+pruebas/errores5.asm:8: error: valor fuera de rango (el valor 70000 no cabe en 16 bits)
+pruebas/errores5.asm:9: error: valor fuera de rango (el valor 300 no cabe en 8 bits)
+pruebas/errores5.asm:10: error: combinación de operandos no válida para la instrucción (el destino no puede ser un valor inmediato)
+pruebas/errores5.asm:60: error: valor fuera de rango (desplazamiento -144 fuera de [-128, 127])
+pruebas/errores5.asm:62: error: mnemónico o directiva no reconocido (columna 1: 'ROL')
+pruebas/errores5.asm:63: error: mnemónico o directiva no reconocido (columna 1: 'FOO')
+pruebas/errores5.asm:64: error: error de sintaxis (columna 8: falta un operando después de la coma)
+pruebas/errores5.asm:6: error: símbolo no definido ('NOEXISTE')
+pruebas/errores5.asm:11: error: valor fuera de rango (desplazamiento 142 fuera de [-128, 127])
+pruebas/errores5.asm:65: error: símbolo no definido ('NOEXISTE2')
+pruebas/errores5.asm:3: advertencia: la etiqueta FARF_SIN_DEFINIR_AQUI se declaró pero nunca se usó
+pruebas/errores5.asm:4: advertencia: la etiqueta INICIO se declaró pero nunca se usó
+pruebas/errores5.asm:66: advertencia: la etiqueta SIN_USO se declaró pero nunca se usó

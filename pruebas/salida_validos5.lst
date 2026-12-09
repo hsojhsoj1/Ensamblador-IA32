@@ -1,0 +1,32 @@
+LISTADO DE: pruebas/validos5.asm
+
+00000000                              1  ; validos5.asm - Quinta Etapa: registros de 8, 16 y 32 bits, saltos hacia atrás y adelante,
+00000000                              2  ; EQU, DB/DW/DD, INT, PUSH/POP, CALL y directivas
+00000000                              3  BITS 32
+00000000                              4  .code
+00000000                              5  ORG 0
+00000000                              6  LIMITE EQU 3
+00000000  B8 00 00 00 00              7  INICIO: MOV EAX, 0            ; B8 00 00 00 00
+00000005  41                          8  CICLO: INC ECX                ; 41
+00000006  01 C8                       9  ADD EAX, ECX                  ; 01 C8
+00000008  81 F9 03 00 00 00          10  CMP ECX, LIMITE               ; 81 F9 03 00 00 00 (LIMITE es constante)
+0000000E  75 F5                      11  JNE CICLO                     ; salto hacia atrás, rel8 = F5
+00000010  B0 07                      12  MOV AL, 7                     ; B0 07 (registro de 8 bits)
+00000012  66 BB 34 12                13  MOV BX, 0x1234                ; 66 BB 34 12 (registro de 16 bits)
+00000016  88 DC                      14  MOV AH, BL                    ; 88 DC (AH código 4, BL código 3)
+00000018  66 01 CA                   15  ADD DX, CX                    ; 66 01 CA
+0000001B  55                         16  PUSH EBP                      ; 55
+0000001C  5D                         17  POP EBP                       ; 5D
+0000001D  CD 80                      18  INT 0x80                      ; CD 80
+0000001F  E8 07 00 00 00             19  CALL FIN                      ; salto hacia adelante, rel32
+00000024  74 05                      20  JE FIN                        ; salto hacia adelante, rel8
+00000026  BC FF 00 00 00             21  MOV ESP, 0FFh                 ; BC FF 00 00 00
+0000002B  C3                         22  FIN: RET                      ; C3
+0000002C                             23  .data
+00000000                             24  ORG 0x40
+00000040  01 00 02 00 03 00          25  TABLA DW 1, 2, 3
+00000046  48 4F 4C                   26  MSG: DB 'H', 'O', 'L'
+00000049  78 56 34 12                27  VAR: DD 0x12345678
+0000004D                             28  END
+
+Errores: 0

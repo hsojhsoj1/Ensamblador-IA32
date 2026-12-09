@@ -1,0 +1,71 @@
+LISTADO DE: pruebas/errores5.asm
+
+00000000                              1  ; errores5.asm - Quinta Etapa: errores detectados por el ensamblador
+00000000                              2  BITS 32
+00000000                              3  FARF_SIN_DEFINIR_AQUI:
+00000000  B8 01 00 00 00              4  INICIO: MOV EAX, 1
+00000005                              5  INICIO: NOP                   ; SIMBOLO_DUPLICADO
+00000005  E9 00 00 00 00              6  JMP NOEXISTE                  ; SIMBOLO_NO_DEFINIDO (al final)
+0000000A                              7  MOV AL, EAX                   ; COMBINACION_INVALIDA: tamaños distintos
+0000000A                              8  MOV AX, 70000                 ; FUERA_DE_RANGO (16 bits)
+0000000A                              9  ADD AL, 300                   ; FUERA_DE_RANGO (8 bits)
+0000000A                             10  MOV 5, EAX                    ; COMBINACION_INVALIDA: destino inmediato
+0000000A  74 00                      11  JE FARF                       ; FUERA_DE_RANGO: rel8 hacia adelante, demasiado lejos
+0000000C  90                         12  LEJOS: NOP
+0000000D  01 02 03                   13  DB 1, 2, 3
+00000010  01 02 03                   14  DB 1, 2, 3
+00000013  01 02 03                   15  DB 1, 2, 3
+00000016  01 02 03                   16  DB 1, 2, 3
+00000019  01 02 03                   17  DB 1, 2, 3
+0000001C  01 02 03                   18  DB 1, 2, 3
+0000001F  01 02 03                   19  DB 1, 2, 3
+00000022  01 02 03                   20  DB 1, 2, 3
+00000025  01 02 03                   21  DB 1, 2, 3
+00000028  01 02 03                   22  DB 1, 2, 3
+0000002B  01 02 03                   23  DB 1, 2, 3
+0000002E  01 02 03                   24  DB 1, 2, 3
+00000031  01 02 03                   25  DB 1, 2, 3
+00000034  01 02 03                   26  DB 1, 2, 3
+00000037  01 02 03                   27  DB 1, 2, 3
+0000003A  01 02 03                   28  DB 1, 2, 3
+0000003D  01 02 03                   29  DB 1, 2, 3
+00000040  01 02 03                   30  DB 1, 2, 3
+00000043  01 02 03                   31  DB 1, 2, 3
+00000046  01 02 03                   32  DB 1, 2, 3
+00000049  01 02 03                   33  DB 1, 2, 3
+0000004C  01 02 03                   34  DB 1, 2, 3
+0000004F  01 02 03                   35  DB 1, 2, 3
+00000052  01 02 03                   36  DB 1, 2, 3
+00000055  01 02 03                   37  DB 1, 2, 3
+00000058  01 02 03                   38  DB 1, 2, 3
+0000005B  01 02 03                   39  DB 1, 2, 3
+0000005E  01 02 03                   40  DB 1, 2, 3
+00000061  01 02 03                   41  DB 1, 2, 3
+00000064  01 02 03                   42  DB 1, 2, 3
+00000067  01 02 03                   43  DB 1, 2, 3
+0000006A  01 02 03                   44  DB 1, 2, 3
+0000006D  01 02 03                   45  DB 1, 2, 3
+00000070  01 02 03                   46  DB 1, 2, 3
+00000073  01 02 03                   47  DB 1, 2, 3
+00000076  01 02 03                   48  DB 1, 2, 3
+00000079  01 02 03                   49  DB 1, 2, 3
+0000007C  01 02 03                   50  DB 1, 2, 3
+0000007F  01 02 03                   51  DB 1, 2, 3
+00000082  01 02 03                   52  DB 1, 2, 3
+00000085  01 02 03                   53  DB 1, 2, 3
+00000088  01 02 03                   54  DB 1, 2, 3
+0000008B  01 02 03                   55  DB 1, 2, 3
+0000008E  01 02 03                   56  DB 1, 2, 3
+00000091  01 02 03                   57  DB 1, 2, 3
+00000094  01 02 03                   58  DB 1, 2, 3
+00000097  01 02 03                   59  DB 1, 2, 3
+0000009A                             60  JE LEJOS                      ; FUERA_DE_RANGO: rel8 hacia atrás, demasiado lejos
+0000009A  C3                         61  FARF: RET
+0000009B                             62  ROL EAX, 1                    ; MNEMONICO_INVALIDO
+0000009B                             63  FOO                           ; MNEMONICO_INVALIDO
+0000009B                             64  MOV EAX,                      ; SINTAXIS
+0000009B  8B 05 00 00 00 00          65  MOV EAX, [NOEXISTE2]          ; SIMBOLO_NO_DEFINIDO
+000000A1  90                         66  SIN_USO: NOP                  ; advertencia: etiqueta sin uso
+000000A2                             67  END
+
+Errores: 12

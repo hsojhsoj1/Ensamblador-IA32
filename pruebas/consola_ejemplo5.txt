@@ -1,0 +1,1 @@
+pruebas/ejemplo5.asm:5: advertencia: la etiqueta INICIO se declaró pero nunca se usó

@@ -1,0 +1,16 @@
+LISTADO DE: pruebas/seccion8.asm
+
+00000000                              1  ; seccion8.asm - Quinta Etapa: ejemplo de la sección 8 del enunciado
+00000000                              2  BITS 32
+00000000                              3  
+00000000                              4  INICIO:
+00000000  B8 00 00 00 00              5    MOV EAX, 0
+00000005  E9 0A 00 00 00              6    JMP FIN
+0000000A                              7  
+0000000A  B8 0A 00 00 00              8    MOV EAX, 10
+0000000F  05 05 00 00 00              9    ADD EAX, 5
+00000014                             10  
+00000014                             11  FIN:
+00000014  89 C3                      12    MOV EBX, EAX
+
+Errores: 0
